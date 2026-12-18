@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="lens.svg">
+<link rel="apple-touch-icon" href="touch.png">
+<link rel="canonical" href="https://optoby119-beep.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://optoby119-beep.github.io/">
+<meta property="og:title" content="Xiaopeng Tan — Optics and photonics">
+<meta property="og:description" content="Optics student at Institut d’Optique Graduate School. Polarization imaging, microscopy and fiber optics.">
+<meta property="og:image" content="https://optoby119-beep.github.io/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustrated portrait of Xiaopeng Tan alongside a converging lens diagram">
+<meta name="twitter:card" content="summary_large_image">
+<title>XIAOPENG.TAN — Optics and photonics</title>
+<meta name="description" content="Xiaopeng Tan, optics student at Institut d’Optique Graduate School. Research in polarization imaging, microscopy and fiber optics.">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--paper:#fdfdfc;--ink:#21201c;--gray:#63635e;--hover:#f4f4f2;--line:#c6c6bf}
+@media(prefers-color-scheme:dark){:root{--paper:#111110;--ink:#eeeeec;--gray:#b5b3ad;--hover:#1e1e1c;--line:#585853}}
+body{margin:auto;max-width:692px;padding:104px 24px 120px;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,p{margin:0;font:inherit}
+header,nav,article div{display:flex;justify-content:space-between;align-items:baseline}
+h1,h2{font-weight:550}
+h1{letter-spacing:.045em;font-size:15px}
+nav{gap:4px;margin-right:-8px}
+button{color:var(--gray);background:none;border:none;font:inherit;font-size:14px;cursor:pointer;padding:10px 8px;border-radius:6px}
+button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+section,footer{margin-top:108px}
+h2{margin-bottom:20px}
+p,small,summary span,time{color:var(--gray);font-size:inherit}
+p{line-height:1.65;text-wrap:pretty}
+summary{cursor:pointer;list-style:none;padding:12px 40px 12px 16px;margin:0 -16px;border-radius:7px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary span{display:block}
+summary small{display:block;margin-top:3px;font-size:13px;line-height:1.5}
+summary:after,summary:before{content:"";position:absolute;right:17px;top:50%;width:11px;height:1px;background:var(--gray)}
+summary:before{transform:rotate(90deg)}
+details[open]:not(.closing) summary:before{transform:rotate(0deg);opacity:0}
+details p{margin:4px 0 24px;padding-left:16px;border-left:1px solid var(--line)}
+details+details{margin-top:4px}
+#work h2{margin-bottom:12px}
+article+article{margin-top:28px}
+article div{gap:10px}
+article p{margin-top:4px}
+time{font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:4px}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--gray);outline-offset:3px}
+@media(hover:hover){summary:hover,button:hover{background:var(--hover)}}
+@media(max-width:639px){body{padding:53px 24px 72px}section,footer{margin-top:64px}header{flex-wrap:wrap}article div{display:block}time{display:block;margin-top:3px}nav{gap:0}summary{padding-block:10px}h1{font-size:14px}}
+header::after,section+section h2::after,footer::before{content:"";height:1px;background:currentColor}
+header::after{flex:1;align-self:center;margin:0 20px;opacity:.19}
+nav{order:1}
+section+section h2{display:flex;align-items:center;gap:12px}
+section+section h2::after{width:28px;opacity:.45}
+footer{position:relative}
+footer::before{position:absolute;inset:-36px 0 auto;opacity:.19}
+footer a::after{content:"↗";display:inline-block;margin-left:7px;font-size:14px;color:var(--ink)}
+@media(max-width:639px){header::after{margin:0 12px}footer::before{top:-24px}}
+
+.plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px;margin:0 0 32px}
+figure{margin:0;min-width:0}
+.plates figure:first-child{grid-column:1/-1}
+.plates button{display:block;width:100%;padding:0;cursor:zoom-in;overflow:hidden;background:white}
+.plates img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.plates figure:first-child img{aspect-ratio:4/1;object-position:50% 56%}
+figcaption{margin-top:8px;font-size:13px;line-height:1.55;color:var(--gray)}
+dialog{padding:0;border:0;background:transparent;max-width:96vw;max-height:96dvh}
+dialog::backdrop{background:rgb(0 0 0 / .88)}
+dialog img{display:block;max-width:94vw;max-height:78dvh;object-fit:contain;cursor:zoom-out;background:white}
+dialog figcaption{color:white;text-align:center;padding:0 10px}
+dialog button{display:block;margin-left:auto;font-size:24px;color:white;line-height:1}
+dialog button:hover{background:#333}
+@media(max-width:540px){.plates{grid-template-columns:1fr;gap:18px}}
+.plates figure:nth-child(n+4) img{aspect-ratio:1536/1420;object-fit:contain;background:#222}
+@media(max-width:540px){.plates figure:nth-child(n+4) img{aspect-ratio:var(--original-ratio,auto)}}
+.plates.fiber figure img{aspect-ratio:var(--original-ratio,auto);object-fit:contain;background:white}
+.plates.fiber figure:nth-child(2),.plates.fiber figure:nth-child(5){grid-column:1/-1}
+.plates.fiber figure:nth-child(5) button{max-width:513px;margin:auto}
+.plates.fiber figure:nth-child(3) img,.plates.fiber figure:nth-child(4) img{aspect-ratio:1109/627;background:#f5f2f6}
+@media(max-width:540px){.plates.fiber figure:nth-child(n) img{aspect-ratio:var(--original-ratio,auto)}}
+header{align-items:center}
+h1{display:flex;align-items:center;gap:14px}
+.portrait{display:block;width:60px;height:60px;border-radius:50%;overflow:hidden;flex:none}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+@media(max-width:639px){.portrait{width:44px;height:44px}h1{gap:10px}}
+@media(max-width:380px){header::after{display:none}nav button{padding-inline:6px}nav{margin-right:-6px}h1{gap:8px}.portrait{width:38px;height:38px}}
+.project-body{display:flow-root;overflow:hidden}
+.project-body .plates button:focus-visible{outline-offset:-3px}
+@media(prefers-reduced-motion:no-preference){
+ summary:before{transition:transform 230ms ease-out,opacity 170ms ease-out}
+ summary{transition:background-color 130ms ease-out}
+}
+@media screen and (prefers-reduced-motion:no-preference){.awaiting{opacity:0}}
+@media print{.awaiting{opacity:1}}
+.plates.robot figure img{aspect-ratio:var(--original-ratio);object-fit:contain;object-position:center}
+.plates.robot figure:nth-child(2){grid-column:1/-1}
+@media(min-width:541px){.plates.robot figure:nth-child(n+3) img{aspect-ratio:1120/856;background:var(--hover)}}
+
+#music{margin-top:72px}
+#music h2{display:flex;align-items:center;gap:12px}
+#music h2:after{content:"";height:1px;width:28px;background:currentColor;opacity:.45}
+.track{display:flex;align-items:center;gap:15px}
+#toggle-song{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--paper);padding:0}
+#toggle-song svg{width:19px;height:19px;fill:currentColor}
+#toggle-song .pause,.playing .play{display:none}
+#toggle-song.playing .pause{display:block}
+#song-title{font-weight:500;line-height:1.45}
+.track small{display:block;font-size:14px}
+.timeline{display:flex;align-items:center;gap:13px;font-size:13px;color:var(--gray);font-variant-numeric:tabular-nums;margin-top:6px}
+#seek{min-width:0;flex:1;margin:0;height:44px;appearance:none;-webkit-appearance:none;background:linear-gradient(to right,var(--ink) var(--progress,0%),var(--line) var(--progress,0%)) center/100% 2px no-repeat;cursor:pointer}
+#seek::-webkit-slider-thumb{-webkit-appearance:none;width:10px;height:10px;border-radius:50%;background:var(--ink)}
+#seek::-moz-range-thumb{width:10px;height:10px;border:0;border-radius:50%;background:var(--ink)}
+@media(prefers-reduced-motion:no-preference){#toggle-song{transition:transform .16s ease-out}#toggle-song:active{transform:scale(.94)}}
+@media(max-width:639px){#music{margin-top:52px}}
+#music{display:grid;grid-template-columns:minmax(0, .95fr) minmax(0,1.15fr);align-items:center;gap:32px}
+#music{min-height:217px}#lyrics[hidden]{display:block;visibility:hidden}
+.deck-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+#music h2{margin:0}
+#translation{display:flex;align-items:center;gap:7px;min-height:40px;font-size:13px;padding:0 4px;text-decoration:none}
+#translation:after{content:'';width:24px;height:14px;background:radial-gradient(circle at 7px center,var(--paper) 4px,transparent 4.6px),var(--line);border-radius:8px}
+#translation[aria-pressed=true]:after{background:radial-gradient(circle at 17px center,var(--paper) 4px,transparent 4.6px),var(--ink)}
+#lyrics{height:217px;overflow:hidden;mask-image:linear-gradient(transparent,#000 38%,#000 62%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 38%,#000 62%,transparent)}
+#lyrics>div{position:relative}
+#lyrics>div>div{padding:9px 0;opacity:.46;line-height:1.55;font-size:15px;text-wrap:pretty}
+#lyrics>div>.current{opacity:1;font-weight:500}
+#lyrics .current [lang=ja] span{color:var(--gray);opacity:.69}
+#lyrics .current [lang=ja] .sung{opacity:1}
+#lyrics .current [lang=ja] .singing{color:var(--ink);opacity:1}
+@media(prefers-reduced-motion:no-preference){#lyrics [lang=ja] span{transition:color 70ms,opacity 70ms}}
+#lyrics small:not([hidden]){display:block;font-size:14px;margin-top:3px;font-weight:400}
+@media(prefers-reduced-motion:no-preference){#lyrics>div>div{transition:opacity .4s ease}}
+@media(max-width:639px){
+ #music{grid-template-columns:1fr;min-height:0;margin-top:30px}
+ footer{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);column-gap:16px;align-items:center}
+ footer .contact-info{min-width:0}
+ footer .contact-info h2{margin-bottom:13px}
+ footer a{font-size:clamp(13px,3.55vw,16px);overflow-wrap:anywhere}
+ footer a::after{display:none}
+ footer #lyrics{min-width:0;height:158px;text-align:right;color:var(--gray);overflow-wrap:anywhere;
+  -webkit-mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent);
+  mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent)}
+ footer #lyrics>div>div{font-size:14px;line-height:1.45;padding:7px 0;opacity:.38;text-wrap:balance}
+ footer #lyrics>div>.current{opacity:.9;font-weight:400}
+ footer #lyrics small:not([hidden]){font-size:13px;line-height:1.4;color:inherit;opacity:.88}
+}
+@media(max-width:374px){
+ footer{grid-template-columns:minmax(0,39fr) minmax(0,61fr);column-gap:12px}
+ footer #lyrics{height:170px}
+ footer #lyrics>div>div{font-size:13px}
+ footer a{display:inline-block;max-width:100%}
+}
+body :is(h1,h2,summary strong,article div a){font-family:Baskerville,"Baskerville Old Face",Georgia,"Songti SC","STSong","Noto Serif CJK SC","Noto Serif SC",SimSun,"Source Han Serif SC","Times New Roman",serif;font-size:1.13em}
+
+#beyond p+p{margin-top:14px}
+#beyond em{color:var(--ink)}
+:lang(zh) #beyond em{font-style:normal}
+details .methods{display:block;color:var(--gray);margin:6px 0 10px 17px;font-size:13px;line-height:1.6}
+footer::before{display:none}
+.optic{position:absolute;top:-36px;left:0;right:0;height:40px;transform:translateY(-50%);display:flex;align-items:center;color:var(--gray)}
+.optic::before,.optic::after{content:"";height:1px;background:var(--line);flex:1}
+.optic::after{flex:2}
+.optic svg{width:min(65%,240px);height:auto;overflow:visible}
+.optic .trace{opacity:0}
+@media(max-width:639px){.optic{top:-24px}}
+@media(prefers-reduced-motion:no-preference){
+ .optic.run .trace{animation:lightpass 1.65s ease-in-out}
+ @keyframes lightpass{0%{stroke-dashoffset:1;opacity:0}25%{opacity:.9}74%{stroke-dashoffset:0;opacity:.85}100%{stroke-dashoffset:0;opacity:0}}
+}
+</style>
+<header><h1><span class="portrait"><img alt="" src="images/figure-0.png"></span>XIAOPENG.TAN</h1><nav aria-label="Language">
+<button lang="en" aria-label="English" aria-pressed="true">EN</button>
+<button lang="zh" aria-label="中文" aria-pressed="false">中文</button>
+<button lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+</nav></header>
+<main>
+<section><h2>Now</h2><p>I study optics at Institut d’Optique Graduate School (IOGS) in France. For my undergraduate thesis, I’m designing a biological microscope in Zemax.</p></section>
+<section id="work"><h2>Research projects</h2></section>
+<section id="education"><h2>Education</h2></section>
+<section id="experience"><h2>Internships</h2></section>
+<section id="beyond"><h2>Beyond optics</h2><p></p><p></p><p></p></section>
+</main>
+<footer><div class="optic" aria-hidden="true"><svg viewBox="0 0 240 40" fill="none" stroke="currentColor">
+<path d="M0 20H240" stroke="var(--line)"/>
+<path d="M0 13H92L204 20 92 27H0" opacity=".46"/>
+<ellipse cx="92" cy="20" rx="4" ry="17" opacity=".72"/>
+<g class="trace" stroke="var(--ink)" stroke-dasharray="1 1"><path pathLength="1" d="M0 13H92L204 20"/><path pathLength="1" d="M0 27H92L204 20"/></g>
+<circle cx="204" cy="20" r="2" fill="currentColor" stroke="none"/></svg></div><div class="contact-info"><h2>Contact</h2><p><a href="mailto:optoby119@gmail.com">optoby119@<wbr>gmail.com</a></p></div></footer>
+<section id="music" aria-labelledby="song-heading">
+ <div class="deck"><div class="deck-head"><h2 id="song-heading">Music</h2><button id="translation" type="button" aria-pressed="false">Translation</button></div>
+ <div class="track">
+  <button id="toggle-song" type="button" aria-label="Play" aria-describedby="song-title">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path class="play" d="M6 3.8Q6 2 7.6 3L21 11.1Q22.5 12 21 12.9L7.6 21Q6 22 6 20.2Z"/><path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg>
+  </button>
+  <div><div id="song-title" lang="ja">ちいさな冒険者</div><small>Humbert Humbert</small></div>
+ </div>
+ <div class="timeline"><span id="elapsed">0:00</span><input id="seek" type="range" min="0" max="199.33" value="0" step="0.1" aria-label="Playback position"><span id="length">3:19</span></div>
+ <audio id="song" preload="none" src="little-adventurer.mp3"></audio>
+ <small id="song-error" role="status"></small></div>
+ <div id="lyrics" hidden><div></div></div>
+</section>
+
+<dialog aria-labelledby="zoom-label"><button type="button">×</button><figure><img alt=""><figcaption id="zoom-label"></figcaption></figure></dialog>
+<script>
+const captions=[
+ [
+  "Fig. 1 · Dual-wavelength optical layout. Red and green beams pass through the sample and metasurface (MS) before reaching the CCD.",
+  "Fig. 2 · Glass substrate with an array of bright spots near the center.",
+  "Fig. 3 · Microscope view of a single square region on the substrate.",
+  "Fig. 4 · Scanning electron micrograph of the metasurface nanopillars. Scale bar: 2 µm.",
+  "Fig. 5 · Red and green diffraction spots for four polarization directions, from top to bottom: −45°, x, +45° and y."
+ ],
+ [
+  "图 1　双波长成像光路。红光和绿光经过样本与超表面（MS），最终由 CCD 记录。",
+  "图 2　玻璃基片实物，中央可见一组亮点。",
+  "图 3　显微镜下的基片局部，可见单个方形区域。",
+  "图 4　超表面纳米柱阵列的扫描电镜图，标尺为 2 µm。",
+  "图 5　不同偏振方向下的红绿光衍射光斑。自上而下依次为 −45°、x、+45° 和 y。"
+ ],
+ [
+  "Fig. 1 · Montage optique à deux longueurs d’onde. Les faisceaux rouge et vert traversent l’échantillon et la métasurface (MS) avant d’atteindre le capteur CCD.",
+  "Fig. 2 · Substrat en verre présentant un réseau de points lumineux au centre.",
+  "Fig. 3 · Vue au microscope d’une zone carrée du substrat.",
+  "Fig. 4 · Réseau de nanopiliers de la métasurface observé au microscope électronique à balayage. La barre d’échelle représente 2 µm.",
+  "Fig. 5 · Taches de diffraction rouges et vertes pour quatre directions de polarisation. De haut en bas, −45°, x, +45° et y."
+ ]
+]
+const zoom=document.querySelector('dialog')
+const closeZoom=zoom.querySelector('button')
+zoom.onclick=e=>{if(e.target===zoom || e.target===closeZoom || e.target.tagName==='IMG')zoom.close()}
+function showFigures(i,project,imageSources,captions,kind){
+ let grid=project.querySelector('.plates')
+ if(!grid){
+  grid=document.createElement('div')
+  grid.className='plates '+kind
+  project.append(grid)
+  for(const src of imageSources){
+   const f=document.createElement('figure')
+   f.innerHTML='<button type="button" aria-haspopup="dialog"><img loading="lazy" decoding="async" alt=""></button><figcaption></figcaption>'
+   const img=f.querySelector('img')
+   const sizes=kind==='robot'?[[1600,802],[621,371],[1120,856],[1600,992]]:kind==='fiber'?[[1119,319],[1997,648],[826,426],[1109,627],[513,441],[506,306],[506,306]]:[[4000,2250],[1024,768],[2448,2048],[1536,1420],[1166,893]]
+   const [w,h]=sizes[grid.children.length]
+   img.style.setProperty('--original-ratio',w+' / '+h)
+   img.src=src
+   f.querySelector('button').onclick=()=>{
+    zoom.querySelector('img').src=src
+    zoom.querySelector('figcaption').textContent=f.querySelector('figcaption').textContent
+    zoom.showModal()
+   }
+   grid.append(f)
+  }
+ }
+ closeZoom.setAttribute('aria-label',['Close','关闭','Fermer'][i])
+ grid.querySelectorAll('figure').forEach((f,j)=>{
+  const label=captions[i][j]
+  f.querySelector('figcaption').textContent=label
+  f.querySelector('img').alt=label
+  f.querySelector('button').setAttribute('aria-label',['Enlarge ','放大','Agrandir '][i]+label)
+ })
+}
+
+const labels=[
+['Now','Research projects','Education','Internships','Contact','Language','Optics and photonics'],
+['近况','研究项目','教育经历','实习经历','联系方式','语言','谭骁鹏 · 光学工程'],
+['En ce moment','Projets de recherche','Formation','Stages','Contact','Langue','Optique et photonique']]
+const intro=[document.querySelector('main p').textContent,
+"我目前就读于法国高等光学学院（IOGS）。作为本科毕业设计，我正在用 Zemax 设计一台生物显微镜。", "Je suis élève ingénieur à l’Institut d’Optique Graduate School (IOGS), en France. Pour mon projet de fin de licence, je conçois le système optique d’un microscope biologique sous Zemax."]
+const projects=[
+[
+["Dual-wavelength polarization phase imaging","Using a metasurface to reveal birefringence in mouse skin.","I led a team of three that used FDTD simulations to design a polarization-splitting metasurface for red and green light. We fabricated it in collaboration with the University of Chinese Academy of Sciences (UCAS). We measured relative diffraction efficiencies of about 50% at 632.8 nm and 45% at 532 nm. I also helped test the imaging system on mouse skin samples.","Provincial student innovation and entrepreneurship project"],
+["双波长偏振相位成像","用超表面观察小鼠皮肤组织中的双折射现象。","我带领三人团队，利用 FDTD 仿真设计了双波长偏振分束超表面，并与中国科学院大学合作制备了器件。我们测得红光（632.8 nm）和绿光（532 nm）的相对衍射效率分别约为 50% 和 45%。我还参与了小鼠皮肤样本的成像测试。","省级大学生创新创业项目"],
+["Imagerie de phase polarimétrique à deux longueurs d’onde","Observer la biréfringence de la peau de souris à l’aide d’une métasurface.","J’ai dirigé une équipe de trois personnes pour concevoir par simulation FDTD une métasurface qui sépare les polarisations à deux longueurs d’onde. Nous l’avons fabriquée en collaboration avec l’Université de l’Académie chinoise des sciences (UCAS). Les efficacités de diffraction relatives mesurées étaient d’environ 50 % à 632,8 nm et 45 % à 532 nm. J’ai également participé aux essais d’imagerie sur des échantillons de peau de souris.","Projet étudiant d’innovation et d’entrepreneuriat de niveau provincial"]],
+[
+["Microscope objective for pathology slides","Keeping fine details in focus across the field of view.","I led a team of four working on an infinity-corrected objective in Zemax. We optimized the design and evaluated contrast across the field. At 145 line pairs per millimeter, the simulated modulation transfer function (MTF) exceeded 0.4 at the center and 0.3 at the edge."],
+["病理切片显微物镜","让病理切片上的细节在视场边缘也能清晰呈现。","我带领四人团队，在 Zemax 中优化无限远共轭物镜，并比较视场中心与边缘的成像质量。在 145 线对/毫米处，仿真的调制传递函数（MTF）在中心大于 0.4，在边缘大于 0.3。"],
+["Objectif de microscope pour lames histologiques","Préserver les détails des coupes histologiques jusqu’en bord de champ.","J’ai dirigé une équipe de quatre personnes pour optimiser un objectif corrigé à l’infini sous Zemax. À 145 paires de lignes par millimètre, la fonction de transfert de modulation simulée dépassait 0,4 au centre et 0,3 en bord de champ."]],
+[
+["Fiber-optic parametric amplifier","Simulating how the gain spectrum changes with pump power.","A teammate and I modeled a single-pump amplifier with 400 m of highly nonlinear fiber in VPIphotonics. At a pump power of 2 W, the simulated peak gain was about 38 dB."],
+["光纤参量放大器","通过仿真研究泵浦功率如何影响增益谱。","我和同伴用 VPIphotonics 搭建了单泵浦放大器模型，其中包含 400 米高非线性光纤。泵浦功率为 2 W 时，仿真峰值增益约为 38 dB。"],
+["Amplificateur paramétrique à fibre optique","Simuler l’évolution du spectre de gain en fonction de la puissance de pompe.","En binôme, j’ai modélisé sous VPIphotonics un amplificateur à une seule pompe comportant 400 m de fibre hautement non linéaire. À 2 W de puissance de pompe, le gain maximal simulé atteignait environ 38 dB."]],
+[
+["Closed-loop peripheral nerve stimulation","Processing muscle signals and building an interface to control stimulation.","On a project led by Tongji Medical College, I extracted and processed electromyography signals, built the control app’s interface and helped connect the software to the stimulation hardware."],
+["周围神经闭环电刺激","处理肌电信号，开发用于控制神经刺激的应用界面。","在华中科技大学同济医学院主导的项目中，我负责提取和处理肌电信号、开发控制应用的前端，并参与软硬件联调。"],
+["Stimulation des nerfs périphériques en boucle fermée","Traiter les signaux musculaires et concevoir une interface de commande de la stimulation.","Dans ce projet piloté par la faculté de médecine Tongji, j’ai traité les signaux électromyographiques, développé l’interface et participé à l’intégration du matériel et du logiciel."]],
+[
+["Distributed robotics","Mapping the environment with lidar and measuring communication delays between robots.","I designed and assembled the robot chassis and helped build maps using lidar SLAM. In tests with two robots, we measured ROS 2 communication latency of 10–50 ms over Wi-Fi.","National student innovation and entrepreneurship project · Rated Excellent"],
+["分布式机器人智能决策","用激光雷达建图，测量两台机器人之间的通信延迟。","我负责移动机器人的结构设计和装配，也参与了激光雷达 SLAM 建图。两台机器人通过 Wi-Fi 通信时，我们测得 ROS 2 的通信延迟为 10–50 毫秒。","国家级大学生创新创业项目 · 优秀结题"],
+["Robotique distribuée","Cartographier l’environnement par lidar et mesurer la latence des échanges entre deux robots.","J’ai conçu et assemblé le châssis et participé à la cartographie par SLAM lidar. Lors des essais à deux robots, la latence des communications ROS 2 en Wi-Fi était de 10 à 50 ms.","Projet national d’innovation et d’entrepreneuriat étudiant · Mention « Excellent »"]]
+]
+const schools=[
+[
+["Institut d’Optique Graduate School, Université Paris-Saclay","Sep 2026 – present","I’m in my first year of the engineering program through a dual degree with Huazhong University of Science and Technology. Key courses include instrumental optics, optoelectronics, lasers and polarization."],
+["巴黎萨克雷大学高等光学学院","2026.09 至今","我通过华中科技大学与法国高等光学学院的「3+3」双学位项目就读工程师一年级。主要课程包括仪器光学、光电子学、激光与偏振。"],
+["Institut d’Optique Graduate School, Université Paris-Saclay","Depuis sept. 2026","Je suis en première année du cycle ingénieur en double diplôme avec l’Université des sciences et technologies de Huazhong. Mes principaux cours portent sur l’optique instrumentale, l’optoélectronique, les lasers et la polarisation."]],
+[
+["Huazhong University of Science and Technology","Sep 2023 – Jun 2027 (expected)","I’m studying optoelectronic information science and engineering, with coursework in fiber optics, photodetection and signal processing."],
+["华中科技大学","2023.09 – 2027.06（预计）","本科专业是光电信息科学与工程，主要学习光纤光学、光电探测与信号处理。"],
+["Université des sciences et technologies de Huazhong","Sept. 2023 – juin 2027 (prévu)","Licence en sciences et ingénierie de l’information optoélectronique. Mes cours portent notamment sur les fibres optiques, la photodétection et le traitement du signal."]],
+[
+["Chengdu No. 7 High School, Sichuan Province","Sep 2020 – Jun 2023","I graduated from the science track, with a focus on mathematics, physics, chemistry and biology."],
+["四川省成都市第七中学","2020.09 – 2023.06","高中就读理科班，重点学习数学、物理、化学和生物，于 2023 年 6 月毕业。"],
+["Lycée n° 7 de Chengdu, province du Sichuan","Sept. 2020 – juin 2023","J’ai obtenu mon diplôme de fin d’études secondaires en filière scientifique, avec un enseignement axé sur les mathématiques, la physique, la chimie et la biologie."]]
+]
+const jobs=[
+[['FiberHome, Wuhan', 'Jun – Jul 2026', 'I used a five-axis stage to align optical fibers for coupling. I also set up network elements and activated services on an SPN network.'],['烽火通信 · 武汉', '2026.06 – 2026.07', '在光通信生产实习中，我用五维调整架手动完成光纤耦合对准。我还独立创建了 SPN 网元，并完成业务开通配置。'],['FiberHome, Wuhan', 'Juin – juil. 2026', 'J’ai réglé le couplage optique à l’aide d’une platine à cinq axes. J’ai également créé des éléments de réseau et mis en service des liaisons sur un réseau SPN.']],
+[['HGLASER', 'Jun – Jul 2025', 'I wrote software to control a laser machining system and worked with the team to integrate the controls with the optical components.'],['华工激光', '2025.06 – 2025.07', '我为激光加工设备编写控制程序，并参与光学系统与控制系统的联调。'],['HGLASER', 'Juin – juil. 2025', 'J’ai écrit le programme de commande d’un système d’usinage laser et travaillé avec l’équipe pour l’intégrer au dispositif optique.']]]
+const sites={
+ education:['https://www.institutoptique.fr/','https://www.hust.edu.cn/','https://www.cdqz.net/'],
+ experience:['https://www.fiberhome.com/','https://www.hglaser.com/']
+}
+
+const song=document.getElementById('song'), playButton=document.getElementById('toggle-song')
+const seek=document.getElementById('seek'), elapsed=document.getElementById('elapsed')
+const songLabels=[
+ ['Music','Play','Pause','Playback position','Unable to play this track. Please try again.'],
+ ['音乐','播放','暂停','播放进度','暂时无法播放，请重试。'],
+ ['Musique','Lire','Pause','Position de lecture','Lecture impossible. Veuillez réessayer.']
+]
+let songLang=0, pendingSeek=null
+const stamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')
+const verses=[
+ [0,'ちいさな冒険者','Little Adventurer','小小冒险者','Petit aventurier'],
+ [11.82,'転んで擦りむいたとこ','I fell and scraped my skin.','摔了一跤，擦破了皮。','Je suis tombé, je me suis écorché.'],
+ [17.76,'血がにじんで しみるけれど','A little blood seeps out and it stings.','血一点点渗出来，隐隐作痛。','Un peu de sang perle, ça pique.'],
+ [23.94,'へっちゃらさ すぐ治るから','I’m fine. It’ll heal in no time.','没事的，很快就会好。','Même pas mal, ça guérira vite.'],
+ [29.72,'明日にはかさぶたできる','By tomorrow it’ll have scabbed over.','明天就会结痂了。','Demain, il y aura déjà une croûte.'],
+ [35.95,'今日もまた バカにされたよ','They made fun of me again today.','今天又被人嘲笑了。','Aujourd’hui encore, on s’est moqué de moi.'],
+ [41.71,'恥ずかしいし 悔しいけれど','I’m embarrassed and it hurts my pride.','又难为情，又不甘心。','J’ai honte et j’enrage, mais…'],
+ [47.96,'へっちゃらさ 覚えておけよ','I’m fine. Just you wait.','没关系，你们等着瞧。','Ça va. Attendez un peu !'],
+ [53.74,'今に笑い返してやる','Soon I’ll be the one laughing.','总有一天，我会笑回去。','Bientôt, ce sera à mon tour de rire.'],
+ [59.68,'岬から 船を出せば','I set sail from the cape.','从海岬扬帆出发。','Je prends la mer depuis le cap.'],
+ [65.69,'風を受け 帆がふくらむ','The wind fills my sail.','风吹过来，船帆鼓了起来。','Le vent gonfle ma voile.'],
+ [71.82,'僕は今 土を離れ','Now I leave the land behind.','此刻，我离开陆地。','Je quitte à présent la terre ferme.'],
+ [77.68,'七つの海を股にかける','I’ll sail the seven seas.','我要航遍七大洋。','Je vais parcourir les sept mers.'],
+ [85.35,'','','',''],
+ [109.03,'喧嘩して 殴られたとこ','Where I got hit in the fight,','打架时挨了一拳的地方，','Là où j’ai pris un coup en me battant,'],
+ [114.67,'紫色 あざになった','a purple bruise has formed.','已经青紫了一片。','un bleu violacé est apparu.'],
+ [121.02,'へっちゃらさ 今日のところは','No big deal. Just for today,','没事的，今天就先这样，','Pas grave. Pour aujourd’hui,'],
+ [126.74,'負けたことにしといてやる','I’ll let you say I lost.','就算我输了吧。','je veux bien dire que j’ai perdu.'],
+ [132.66,'丘に立ち 手を広げ','I stand on the hill, arms wide.','站在山丘上，张开双臂。','Sur la colline, j’ouvre grand les bras.'],
+ [138.65,'風を待ち 羽ばたくのさ','I wait for the wind, then spread my wings.','等风吹来，就振翅飞翔。','J’attends le vent, puis je prends mon envol.'],
+ [144.81,'僕は今 土を離れ','Now I lift off the ground.','此刻，我飞离地面。','Et maintenant, je quitte le sol.'],
+ [150.74,'青空渡る 一羽の鳥','A lone bird crossing the blue sky.','像一只鸟，飞过蓝天。','Un oiseau seul traverse le ciel bleu.'],
+ [156.81,'南から 風が吹いて','A wind blows in from the south.','一阵风从南方吹来。','Le vent se lève au sud.'],
+ [162.78,'急に雨 降り始めた','Suddenly it starts to rain.','突然下起了雨。','Soudain, il se met à pleuvoir.'],
+ [168.84,'春はすぐ 隣にいる','Spring is right beside me.','春天就在身旁。','Le printemps est tout près de moi.'],
+ [174.76,'洗濯物 取り込まなくちゃ','I’d better bring the laundry in!','得赶紧把晾的衣服收进来！','Vite, il faut rentrer le linge !'],
+ [182.35,'','','','']
+]
+const lyrics=document.getElementById('lyrics'), reel=lyrics.firstElementChild, translation=document.getElementById('translation')
+// Absolute vocal onsets in seconds, one per printed character except spaces.
+const onsets=[[],
+ [12.18, 13.27, 13.53, 14.18, 14.74, 15.1, 15.5, 15.86, 16.3, 16.72],
+ [18.12, 18.55, 18.95, 19.5, 19.97, 20.32, 21.04, 21.4, 21.82, 22.53, 22.94, 23.34],
+ [24.3, 24.78, 25.17, 25.32, 25.6, 26, 26.8, 27.23, 27.66, 28.53, 28.94, 29.3],
+ [30.08, 30.74, 31.46, 31.92, 32.33, 32.75, 33.13, 33.61, 34.41, 34.85, 35.22],
+ [36.31, 36.73, 37.14, 37.58, 38, 38.77, 39.2, 39.6, 40, 40.46, 40.87, 41.28],
+ [42.07, 42.45, 42.82, 43.53, 43.94, 44.31, 44.98, 45.76, 46.13, 46.54, 46.94, 47.36],
+ [48.32, 48.8, 49.19, 49.33, 49.62, 50.03, 50.8, 51.58, 52, 52.4, 52.86, 53.27],
+ [54.1, 54.86, 55.55, 56.35, 56.75, 57.56, 57.96, 58.4, 58.85],
+ [60.04, 61.66, 62.07, 63.15, 63.96, 64.36, 64.82, 65.26],
+ [66.05, 66.84, 67.64, 68.04, 69.1, 69.5, 69.94, 70.36, 70.79, 71.25],
+ [72.18, 72.99, 73.75, 75.16, 75.94, 76.32, 77.13],
+ [78.04, 78.85, 79.48, 79.98, 80.89, 81.49, 82.31, 82.73, 83.17, 83.56],
+ [],
+ [109.39, 110.17, 110.57, 111, 111.76, 112.55, 112.95, 113.36, 113.81, 114.21],
+ [115.03, 116.65, 117.88, 118.3, 118.7, 119.18, 119.66, 120.04],
+ [121.38, 121.84, 122.2, 122.34, 122.62, 123.04, 123.8, 124.19, 124.59, 125, 125.42, 125.83, 126.26],
+ [127.1, 127.51, 127.9, 128.61, 129.06, 129.45, 129.88, 130.3, 130.72, 131.15, 131.58, 132],
+ [133.02, 133.81, 134.59, 135, 136.12, 136.53, 136.95, 137.83],
+ [139.01, 139.79, 140.58, 141, 142.1, 142.51, 142.94, 143.37, 143.81, 144.26],
+ [145.17, 145.97, 146.74, 148.13, 148.9, 149.33, 150.13],
+ [151.1, 151.9, 152.73, 153.55, 154.25, 155.05, 155.48, 155.89],
+ [157.17, 158.73, 159.14, 160.2, 161, 161.4, 161.83, 162.26],
+ [163.14, 163.91, 164.68, 166.12, 166.53, 166.94, 167.79, 168.23],
+ [169.2, 169.98, 170.76, 171.16, 172.21, 173.43, 173.88, 174.28],
+ [175.12, 175.94, 176.8, 178.06, 178.49, 178.89, 179.33, 179.75, 180.17, 180.61, 180.78],
+ []]
+const glyphs=verses.map(()=>[])
+const lines=verses.map(([,ja],i)=>{
+ const row=document.createElement('div')
+ row.innerHTML='<div lang="ja"></div><small></small>'
+ row.hidden=!ja
+ if(!onsets[i].length)row.firstChild.textContent=ja
+ else for(const c of ja){
+  if(!c.trim()){row.firstChild.append(c);continue}
+  const letter=document.createElement('span')
+  letter.textContent=c
+  glyphs[i].push(letter)
+  row.firstChild.append(letter)
+ }
+ reel.append(row)
+ return row
+})
+let translated=false, currentLine=-1, lyricTimer
+function centerLyrics(animate){
+ const row=lines[currentLine]
+ if(!row||row.hidden||lyrics.hidden)return
+ reel.style.transition=animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches?'transform 540ms cubic-bezier(.25,.1,.25,1)':'none'
+ reel.style.transform='translateY('+Math.round((lyrics.clientHeight-row.offsetHeight)/2-row.offsetTop)+'px)'
+}
+const lyricLead=.15 // seconds ahead of the audio clock
+function syncLyrics(jump=false){
+ clearTimeout(lyricTimer)
+ if(lyrics.hidden||song.ended)return
+ const lyricTime=song.currentTime+lyricLead
+ const next=verses.findIndex(v=>v[0]>lyricTime+.005)
+ let n=(next<0?verses.length:next)-1
+ if(song.paused && lines[n].hidden)n=next>=0?next:n-1
+ if(n!==currentLine||jump){
+  const smooth=!jump&&!reel.hidden&&n===currentLine+1
+  reel.hidden=lines[n].hidden
+  lines[currentLine]?.classList.remove('current')
+  lines[n].classList.add('current')
+  currentLine=n
+  centerLyrics(smooth)
+ }
+ const marks=onsets[n]
+ const upcoming=marks.findIndex(t=>t>lyricTime+.005)
+ const active=(upcoming<0?marks.length:upcoming)-1
+ glyphs[n].forEach((el,k)=>{
+  const state=k===active?'singing':k<active?'sung':''
+  if(el.className!==state)el.className=state
+ })
+ const due=upcoming>=0?marks[upcoming]:verses[next]?.[0]
+ if(!song.paused&&due!=null)lyricTimer=setTimeout(()=>syncLyrics(),Math.max(25,1000*(due-lyricTime)/Math.max(.1,song.playbackRate)))
+}
+function lyricText(i){
+ translation.textContent=['Translation','翻译','Traduction'][i]
+ translation.setAttribute('aria-pressed',String(translated))
+ lines.forEach((row,j)=>{
+  const sub=row.lastChild
+  sub.lang=['en','zh','fr'][i]
+  sub.hidden=!translated||verses[j][1]===verses[j][i+2]
+  sub.textContent=verses[j][i+2]
+ })
+ centerLyrics(false)
+}
+translation.onclick=()=>{translated=!translated;lyricText(songLang)}
+const compactPlayer=matchMedia('(max-width:639px)')
+function placeLyrics(){
+ const host=document.querySelector(compactPlayer.matches?'footer':'#music')
+ if(lyrics.parentElement!==host)host.append(lyrics)
+ centerLyrics(false)
+}
+placeLyrics()
+compactPlayer.addEventListener('change',placeLyrics)
+song.addEventListener('playing',()=>{
+ lyrics.hidden=false
+ syncLyrics(true)
+})
+song.addEventListener('pause',()=>syncLyrics(true))
+for(const event of ['ended','error'])song.addEventListener(event,()=>{
+ clearTimeout(lyricTimer)
+ lyrics.hidden=true
+})
+song.addEventListener('seeked',()=>syncLyrics(true))
+song.addEventListener('timeupdate',()=>syncLyrics())
+window.addEventListener('resize',()=>centerLyrics(false))
+
+function playerText(i){
+ lyricText(i)
+ songLang=i
+ const labels=songLabels[i]
+ document.getElementById('song-heading').textContent=labels[0]
+ playButton.setAttribute('aria-label',labels[song.paused?1:2])
+ playButton.classList.toggle('playing',!song.paused)
+ seek.setAttribute('aria-label',labels[3])
+ document.getElementById('song-error').textContent=song.error?labels[4]:''
+}
+function progress(){
+ const duration=Number.isFinite(song.duration)?song.duration:199.33
+ const position=pendingSeek??song.currentTime
+ seek.max=duration
+ seek.value=position
+ seek.style.setProperty('--progress',100*position/duration+'%')
+ elapsed.textContent=stamp(position)
+ document.getElementById('length').textContent=stamp(Math.round(duration))
+ seek.setAttribute('aria-valuetext',stamp(position)+' / '+stamp(Math.round(duration)))
+}
+seek.oninput=()=>{
+ if(song.readyState) song.currentTime=+seek.value
+ else pendingSeek=+seek.value
+ progress()
+}
+song.onloadedmetadata=()=>{
+ if(pendingSeek!==null){song.currentTime=Math.min(pendingSeek,song.duration);pendingSeek=null}
+ progress()
+}
+song.ontimeupdate=progress
+song.onplay=song.onpause=song.onerror=()=>playerText(songLang)
+song.onended=()=>{song.currentTime=0;progress();playerText(songLang)}
+playButton.onclick=async()=>{
+ if(!song.paused){song.pause();return}
+ if(song.error)song.load()
+ try{await song.play()}catch(err){
+  if(err.name!=='AbortError')document.getElementById('song-error').textContent=songLabels[songLang][4]
+ }
+}
+progress()
+
+const life=[
+  [
+    "Beyond optics",
+    "I play piano and have played keys with my band at several campus concerts. I’m always up for a game of volleyball.",
+    "Give me a coffee and a good book and I’m set for the afternoon. Two favourites are Camus’s <em>The Stranger</em> and Yu Hua’s <em>To Live</em>.",
+    "I take my camera when I travel and leave plenty of time for museums and galleries. My favourite part is trying something new with someone I love."
+  ],
+  [
+    "光学之外",
+    "我喜欢弹钢琴，也在乐队里弹键盘，和大家一起参加过好几场校园音乐会。有人约我打排球，我也很乐意去。",
+    "有时泡杯咖啡，翻开一本小说，一读就是一下午。加缪的《局外人》和余华的《活着》我都很喜欢。",
+    "旅行时，我喜欢带着相机四处走走，逛博物馆、看展。最开心的还是和爱的人一起试试没做过的事。"
+  ],
+  [
+    "Au-delà de l’optique",
+    "Je joue du piano et je suis aux claviers dans un groupe. On a donné plusieurs concerts sur le campus. Je suis aussi toujours partant pour une partie de volley.",
+    "Avec un café et un bon roman, je ne vois pas l’après-midi passer. J’aime particulièrement <em>L’Étranger</em> de Camus et <em>Vivre !</em> de Yu Hua.",
+    "En voyage, j’aime me balader avec mon appareil photo, visiter des musées et voir des expos. Ce que je préfère, c’est découvrir quelque chose de nouveau à deux, avec la personne que j’aime."
+  ]
+]
+const methods=[
+ ['Team lead · FDTD · Polarization optics','团队负责人 · FDTD 仿真 · 偏振光学','Responsable d’équipe · FDTD · Optique de polarisation'],
+ ['Team lead · Zemax · MTF analysis','团队负责人 · Zemax · MTF 分析','Responsable d’équipe · Zemax · Analyse de la FTM'],
+ ['Optical modeling · VPIphotonics · Gain spectra','光路建模 · VPIphotonics · 增益谱分析','Modélisation optique · VPIphotonics · Spectres de gain'],
+ ['EMG processing · Interface development · System integration','肌电信号处理 · 界面开发 · 软硬件联调','Traitement EMG · Développement d’interface · Intégration'],
+ ['Chassis design · Lidar SLAM · ROS 2','底盘设计 · 激光雷达 SLAM · ROS 2','Conception du châssis · SLAM lidar · ROS 2']
+]
+function render(lang){
+ const i=['en','zh','fr'].indexOf(lang)
+ playerText(i)
+ document.documentElement.lang=lang
+ document.title='XIAOPENG.TAN — '+labels[i][6]
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(b.lang===lang)))
+ document.querySelector('nav').ariaLabel=labels[i][5]
+ document.querySelectorAll('main section:not(#beyond) h2,footer h2').forEach((el,k)=>el.textContent=labels[i][k])
+ document.querySelector('main p').textContent=intro[i]
+ document.querySelectorAll('#beyond h2,#beyond p').forEach((el,k)=>el.innerHTML=life[i][k])
+ function update(id,data,tag,markup){
+  const section=document.getElementById(id)
+  data.forEach((entry,k)=>{
+   let row=section.children[k+1]
+   if(!row){row=document.createElement(tag);row.innerHTML=markup;section.append(row)}
+   if(tag==='details' && entry[i][3]){
+    const summary=row.querySelector('summary')
+    const note=summary.querySelector('small') || summary.appendChild(document.createElement('small'))
+    note.textContent=entry[i][3]
+   }
+   if(tag==='article') row.querySelector('a').href=sites[id][k]
+   row.querySelectorAll('strong,span,a,time,p').forEach((el,j)=>el.textContent=entry[i][j])
+  })
+ }
+ update('work',projects,'details','<summary><strong style="font-weight:400"></strong><span></span></summary><p></p>')
+ const rows=document.querySelectorAll('#work details')
+ rows.forEach((row,k)=>{
+  let info=row.querySelector('.methods')
+  if(!info){
+   info=document.createElement('small')
+   info.className='methods'
+   row.querySelector('p').before(info)
+  }
+  info.textContent=methods[k][i]
+ })
+ showFigures(i,rows[0],imageSources,captions,'phase')
+ showFigures(i,rows[2],fiberSources,fiberNotes,'fiber')
+ showFigures(i,rows[4],robotSources,robotNotes,'robot')
+ for(const [id,data] of [['education',schools],['experience',jobs]])update(id,data,'article','<div><a target="_blank" rel="noopener noreferrer"></a><time></time></div><p></p>')
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+ render(b.lang)
+ try{localStorage.setItem('xt-language',b.lang)}catch{}
+})
+const imageSources=[
+ "images/figure-1.jpeg",
+ "images/figure-2.jpeg",
+ "images/figure-3.jpeg",
+ "images/figure-4.png",
+ "images/figure-5.png"
+]
+const fiberNotes=[
+ [
+  "Fig. 1 · Pulse input. The two power meters compare signal power before and after the highly nonlinear fiber.",
+  "Fig. 2 · On–off keying (OOK) input with a receiver for bit error rate (BER) and eye diagram analysis.",
+  "Fig. 3 · Input and output spectra. The signal and idler peaks lie on opposite sides of the pump.",
+  "Fig. 4 · Simulated gain rises with pump power and levels off near 4.5 W.",
+  "Fig. 5 · Simulated optical spectrum. The horizontal axis shows frequency relative to 193.9 THz.",
+  "Fig. 6 · Input eye diagram. The vertical scale is in µW.",
+  "Fig. 7 · The eye remains open after amplification. The vertical scale is now in mW."
+ ],
+ [
+  "图 1　脉冲输入链路。两路功率计分别测量高非线性光纤前后的信号功率，用于计算增益。",
+  "图 2　开关键控（OOK）调制链路。接收端增加误码率（BER）测试和眼图分析，用于评估传输质量。",
+  "图 3　输入与输出光谱对比。信号光峰和闲频光峰分布在泵浦峰两侧。",
+  "图 4　仿真增益随泵浦功率增加而上升，在 4.5 W 附近趋于饱和。",
+  "图 5　仿真光谱。横轴为相对于 193.9 THz 的频率偏移，纵轴为光功率（dBm）。",
+  "图 6　放大前的信号眼图，纵轴单位为微瓦（µW）。",
+  "图 7　放大后眼图仍保持张开，纵轴单位变为毫瓦（mW）。"
+ ],
+ [
+  "Fig. 1 · Entrée impulsionnelle. Deux puissancemètres mesurent le signal en amont et en aval de la fibre hautement non linéaire pour déterminer le gain.",
+  "Fig. 2 · Modulation tout ou rien (OOK). Le récepteur permet de mesurer le taux d’erreur binaire et d’analyser le diagramme de l’œil.",
+  "Fig. 3 · Spectres d’entrée et de sortie. Les pics du signal et de l’onde complémentaire se situent de part et d’autre de la pompe.",
+  "Fig. 4 · Le gain simulé augmente avec la puissance de pompe et tend à saturer vers 4,5 W.",
+  "Fig. 5 · Spectre optique simulé en fonction de l’écart de fréquence par rapport à 193,9 THz.",
+  "Fig. 6 · Diagramme de l’œil en entrée. La puissance est exprimée en µW.",
+  "Fig. 7 · L’œil reste ouvert après amplification. La puissance est désormais exprimée en mW."
+ ]
+]
+const fiberSources=[
+ "images/figure-6.jpeg",
+ "images/figure-7.png",
+ "images/figure-8.jpeg",
+ "images/figure-9.jpeg",
+ "images/figure-10.jpeg",
+ "images/figure-11.jpeg",
+ "images/figure-12.jpeg"
+]
+const robotNotes=[
+ [
+  "Fig. 1 · The assembled pyCar chassis, showing the four-wheel layout, battery and control electronics.",
+  "Fig. 2 · Distributed navigation architecture. ROS 2 connects the reinforcement learning environment and agent to Gazebo or the physical robot.",
+  "Fig. 3 · Two robots in Gazebo. Blue sectors show the area scanned by each lidar.",
+  "Fig. 4 · Indoor navigation test course with partitions forming corridors and turns."
+ ],
+ [
+  "图 1　组装完成的 pyCar 移动机器人底盘，可见四轮布局、电池和控制电路。",
+  "图 2　分布式导航架构。环境节点通过 ROS 2 与深度强化学习智能体交换观测、奖励和动作，并向 Gazebo 仿真平台或实体机器人发送速度指令。",
+  "图 3　Gazebo 双车导航仿真。蓝色扇形区域表示两台机器人的激光雷达扫描范围。",
+  "图 4　室内导航测试场地。隔板围出通道和转角，用于实车测试。"
+ ],
+ [
+  "Fig. 1 · Châssis du robot pyCar après assemblage. On distingue les quatre roues, la batterie et les circuits de commande.",
+  "Fig. 2 · Architecture distribuée de navigation. ROS 2 relie les nœuds de l’environnement et de l’agent d’apprentissage par renforcement à Gazebo ou au robot réel.",
+  "Fig. 3 · Simulation de deux robots sous Gazebo. Les zones bleues indiquent le champ de balayage de chaque lidar.",
+  "Fig. 4 · Parcours d’essai en intérieur. Les cloisons délimitent des couloirs et des virages pour les essais de navigation."
+ ]
+]
+const robotSources=[
+ "images/figure-13.jpeg",
+ "images/figure-14.png",
+ "images/figure-15.png",
+ "images/figure-16.jpeg"
+]
+let preferred='en'
+try{
+ const saved=localStorage.getItem('xt-language')
+ if(['en','zh','fr'].includes(saved))preferred=saved
+}catch{}
+render(preferred)
+const optic=document.querySelector('.optic')
+optic.addEventListener('animationend',()=>optic.classList.remove('run'))
+if(matchMedia('(hover:hover)').matches){
+ optic.addEventListener('pointerenter',()=>optic.classList.add('run'))
+}else if('IntersectionObserver' in window){
+ const once=new IntersectionObserver(entries=>{
+  if(entries.some(entry=>entry.isIntersecting)){
+   optic.classList.add('run')
+   once.disconnect()
+  }
+ })
+ once.observe(optic)
+}
+function setupMotion(){
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+ if(!Element.prototype.animate)return
+ const ease='cubic-bezier(.25,.1,.25,1)'
+ const running=new Set()
+ const waiting=new Set()
+ function reveal(el,delay=0,initial=false){
+  if(!reduced.matches){
+   const effect=el.animate([{opacity:0,transform:'translateY('+(initial?8:14)+'px)'},{opacity:1,transform:'translateY(0)'}],
+    {duration:initial?540:740,delay,easing:'cubic-bezier(.32,.08,.28,1)',fill:'backwards'})
+   running.add(effect)
+   effect.onfinish=effect.oncancel=()=>running.delete(effect)
+  }
+  el.classList.remove('awaiting')
+  waiting.delete(el)
+ }
+ const blocks=document.querySelectorAll('header, main > section:first-child, #work > h2, #work > details, #education > *, #experience > *, #beyond > *, footer, #music, .plates figure')
+ const inset=Math.min(68,Math.round(innerHeight*.075))
+ const observer='IntersectionObserver' in window ? new IntersectionObserver(entries=>{
+  let order=0
+  for(const entry of entries){
+   if(!entry.isIntersecting)continue
+   observer.unobserve(entry.target)
+   if(!waiting.has(entry.target))continue
+   if(entry.boundingClientRect.top<0)showNow(entry.target)
+   else reveal(entry.target,Math.min(order++*65,160))
+  }
+ },{rootMargin:'0px 0px -'+inset+'px 0px'}):null
+ function showNow(el){
+  observer?.unobserve(el)
+  waiting.delete(el)
+  el.classList.remove('awaiting')
+  for(const effect of running)if(effect.effect.target===el)effect.cancel()
+ }
+ let order=0
+ if(!reduced.matches){
+  const positions=Array.from(blocks,el=>[el,el.getBoundingClientRect()])
+  for(const [el,box] of positions){
+   if(observer && (!box.height || box.top>=innerHeight-inset)){
+    waiting.add(el)
+    el.classList.add('awaiting')
+    observer.observe(el)
+   }else if(box.bottom>0 && scrollY<1)reveal(el,Math.min(order++*65,260),true)
+  }
+ }
+ document.addEventListener('focusin',event=>{
+  for(const el of blocks)if(el.contains(event.target))showNow(el)
+ })
+ const settle=[]
+ for(const item of document.querySelectorAll('#work details')){
+  const toggle=item.querySelector('summary')
+  const panel=document.createElement('div')
+  panel.className='project-body'
+  panel.append(...Array.from(item.children).slice(1))
+  item.append(panel)
+  let motion=null,opening=false
+  function finish(){
+   if(!motion)return
+   item.open=opening
+   item.classList.remove('closing')
+   panel.inert=false
+   motion.cancel()
+   motion=null
+  }
+  settle.push(finish)
+  toggle.addEventListener('click',event=>{
+   if(reduced.matches||event.defaultPrevented)return
+   event.preventDefault()
+   const start=item.open?panel.getBoundingClientRect().height:0
+   const opacity=item.open?Number(getComputedStyle(panel).opacity):0
+   opening=motion?!opening:!item.open
+   motion?.cancel()
+   item.open=true
+   item.classList.toggle('closing',!opening)
+   panel.inert=!opening
+   const end=opening?panel.getBoundingClientRect().height:0
+   const distance=Math.min(1,Math.abs(end-start)/1000)
+   const effect=panel.animate([{height:start+'px',opacity},{height:end+'px',opacity:opening?1:0}],
+    {duration:opening?310+distance*220:245+distance*155,easing:ease,fill:'both'})
+   motion=effect
+   effect.onfinish=()=>{if(motion===effect)finish()}
+  })
+ }
+ reduced.addEventListener('change',()=>{
+  if(reduced.matches){
+   waiting.forEach(showNow)
+   running.forEach(effect=>effect.cancel())
+   settle.forEach(finish=>finish())
+  }
+ })
+ document.querySelector('nav').addEventListener('click',()=>settle.forEach(finish=>finish()),true)
+}
+setupMotion()
+</script>
+</html>
